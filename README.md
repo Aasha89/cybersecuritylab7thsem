@@ -1,1 +1,0 @@
-# cybersecuritylab7thsem
